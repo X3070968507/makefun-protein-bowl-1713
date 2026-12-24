@@ -5,10 +5,9 @@ for a 5-minute high-protein snack bowl from everyday ingredients.
 """
 
 RECIPE = (
-    "Mash 1 drained tuna can into 200g cottage cheese; stir in diced "
-    "cucumber, 1 tsp mustard, lemon juice, chili flakes and black "
-    "pepper. Eat with carrot sticks: creamy, crunchy, ~48g protein, "
-    "ready in 3 minutes."
+    "Mash 1 drained tuna can into 200g cottage cheese with diced "
+    "cucumber, 1 tsp mustard, lemon squeeze, chili flakes, pepper. "
+    "Creamy, crunchy, tangy: ~48g protein, ready in 3 minutes."
 )
 
 
